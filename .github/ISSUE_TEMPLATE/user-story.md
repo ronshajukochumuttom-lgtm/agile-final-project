@@ -2,7 +2,7 @@
 name: User Story
 about: This template is for creating user stories
 title: ''
-labels: enhancement, technical debt
+labels: ''
 assignees: ''
 
 ---
@@ -17,7 +17,7 @@ assignees: ''
  ### Acceptance Criteria  
    
  ```gherkin
- Given [context]
- When [action]
- Then [outcome]
+ Given [some context]
+ When [certain action is taken]
+ Then [the outcome of action is observed]
  ```
